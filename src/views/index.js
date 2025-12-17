@@ -1,0 +1,6 @@
+export { default as DashboardView } from './DashboardView.vue'
+export { default as ParametrosView } from './ParametrosView.vue'
+export { default as CompraVendaView } from './CompraVendaView.vue'
+export { default as SimuladorView } from './SimuladorView.vue'
+export { default as CarrinhoView } from './CarrinhoView.vue'
+export { default as RelatoriosView } from './RelatoriosView.vue'
